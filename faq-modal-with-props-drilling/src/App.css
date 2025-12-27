@@ -1,0 +1,49 @@
+.faqHead{
+    text-align: center;
+}
+
+.parent{
+    position: absolute;
+    top:10%;
+    left: 50%;
+    transform: translate(-50%);
+}
+.headingFAQ{
+    text-align: center;
+}
+
+.ques{
+margin-top: 0px;
+color: aliceblue;
+background-color: black;
+cursor: pointer;
+margin-bottom: 0px;
+padding: 10px;
+}
+
+.ans{
+    margin: 5px;
+    transform: scaleY(0);
+    height: 0px;
+}
+
+.showAns{
+    border: 2px solid red;
+    padding: 10px;
+    font-size: 20px;
+    height: fit-content;
+    margin-bottom: 20px;
+    transition: 0.7s;
+    transform: scaleY(1);
+    display: block;
+}
+
+.SaveButton{
+    position: absolute;
+    color: aliceblue;
+    top: 0%;
+    right: 50%;
+    transform: translate(-50%);
+    background-color:blue;
+    cursor:pointer;
+}

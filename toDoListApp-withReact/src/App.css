@@ -1,0 +1,49 @@
+
+form{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+form input{
+    height: 44px;
+    flex-basis: 80%;
+}
+
+form button{
+    height: 50px;
+    flex-basis: 20%;
+}
+
+ul{
+    font-size: 40px;
+    list-style: none;
+    color: white;
+    padding: 0px;
+}
+
+ul li{
+    padding-left: 5px;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    height: 30px;
+    background-color: black;
+    margin: 0px;
+    margin-top: 20px;
+    position: relative;
+}
+
+ul li span{
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+}
+
+.taskCompleted{
+background-color: blue;
+color: white;
+text-decoration: line-through;
+}

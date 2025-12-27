@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(11, 11, 77);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h3 {
+  font-size: 40px;
+  padding-bottom: 15px;
+}
+.card {
+  border: 2px solid white;
+  height: fit-content;
+  width: fit-content;
+  color: white;
+  padding: 20px;
+  padding-right: 30px;
+}
+.pw {
+  height: 35px;
+  width: 70%;
+  margin: 10px 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.inputNumber {
+  width: 100px;
+}
+.copy {
+  height: 45px;
+  width: 23%;
+  margin-right: 0px;
+  border: 2px solid blue;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px;
+  font-size: 20px;
+}
+.createpw {
+  width: 100%;
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid blue;
+  background-color: #fff;
+    cursor: pointer;
+
+}

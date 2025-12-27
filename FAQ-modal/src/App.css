@@ -1,0 +1,37 @@
+.faqHead{
+    text-align: center;
+}
+
+.parent{
+    height: 100vh;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.ques{
+margin-top: 0px;
+color: aliceblue;
+background-color: black;
+cursor: pointer;
+margin-bottom: 0px;
+padding: 10px;
+}
+
+.ans{
+    margin: 5px;
+    transform: scaleY(0);
+    height: 0px;
+}
+
+.showAns{
+    border: 2px solid red;
+    padding: 10px;
+    font-size: 20px;
+    height: fit-content;
+    margin-bottom: 20px;
+    transition: 0.7s;
+    transform: scaleY(1);
+    display: block;
+}

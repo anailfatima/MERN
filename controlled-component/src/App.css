@@ -1,0 +1,46 @@
+input , textarea{
+    height: 30px;
+    width: 250px;
+    border: 2px solid pink;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+}
+
+button{
+    width: 260px;
+    height: 40px;
+    background-color: rgb(37, 152, 245);
+    border: 2px solid pink;
+    border-radius: 10px;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+table{
+    position: absolute;
+    right: 50px;
+    top: 80px;
+    border: 2px solid black;
+}
+
+td,th {
+    width: 100px;
+    border: 1px solid black; 
+    padding: 8px; 
+}
+td{
+    background-color:rgb(204, 203, 203) 
+}
+#deleteButton,#updateButton{
+    height: 40px;
+    width: auto;
+    background-color: #fff;
+    color: black;
+    border: 2px solid black;
+    border-radius: 3px;
+    margin-left: 2px;
+    margin-right: 2px;
+}

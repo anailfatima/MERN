@@ -1,0 +1,44 @@
+.btn{
+  position: absolute;
+  top: 70px;
+  right: -30px;
+  transform: rotate(90deg);
+  border: 2px solid black;
+  background-color: red;
+}
+.btn1{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  border: 2px solid black;
+  background-color: pink;
+}
+.modalParent{
+  position: fixed;  /* fixed covers full screen */
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(17, 16, 16, 0.419);
+}
+
+.modalDiv{
+top:-50%;
+text-align: center;
+color: black;
+font-weight: 600;
+font-size: 30px;
+background-color: #fff;
+position: absolute;
+height: 350px;
+width: 350px;
+border: 2px solid white;
+left: 50%;
+transform: translate(-50%,-50%);
+}
+
+.modalDivShown{
+  transition: 0.4s;
+  position: absolute;
+  top:50%
+}

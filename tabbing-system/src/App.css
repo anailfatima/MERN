@@ -1,0 +1,19 @@
+ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+ul li button{
+  height: 50px;
+  width: 150px;
+  background-color:rgb(249, 216, 187);
+  color: black;
+  border: none;
+  border-radius: 30px;
+}
+
+.activeBtn{
+  background-color: red;
+  color: white;
+}

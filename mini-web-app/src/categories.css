@@ -1,0 +1,20 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.categories2{
+list-style-type: none;
+background-color: rgb(177, 177, 224);
+font-size: 25px;
+margin: 10px;
+padding: 10px;
+ overflow: hidden;          /* prevent overflow outside block */
+white-space: normal;       /* allows text to wrap to next line */
+word-break: normal;
+}
+
+.categories2:hover{
+text-decoration: underline;
+cursor: pointer;
+}
